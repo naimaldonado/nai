@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nai Maldonado | Estratega de Negocios & Behavioral Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+        :root {
+            --brand-dark: #1A1A1A;
+            --brand-light: #FDFDFD;
+            --brand-accent: #4A4E57;
+            --brand-beige: #F4F1EE;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-light);
+            color: var(--brand-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--brand-dark);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn-luxury {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--brand-dark);
+        }
+
+        .btn-luxury:hover {
+            color: white;
+            background-color: var(--brand-dark);
+        }
+
+        .section-padding {
+            padding: 120px 0;
+        }
+
+        .glass-header {
+            background: rgba(253, 253, 253, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .reveal { opacity: 0; }
+
+        .service-card {
+            border-bottom: 1px solid #E5E5E5;
+            transition: all 0.5s ease;
+        }
+
+        .service-card:hover {
+            padding-left: 20px;
+            border-bottom-color: var(--brand-dark);
+        }
+
+        .bg-beige { background-color: var(--brand-beige); }
+
+        .hero-img-mask {
+            mask-image: linear-gradient(to bottom, black 95%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, black 95%, transparent 100%);
+        }
+
+        .hero-image-shadow {
+            filter: drop-shadow(0 20px 50px rgba(0,0,0,0.1));
+        }
+
+        .side-banner-container {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background-color: #f7f7f7;
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .side-banner-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center; 
+            filter: grayscale(100%) contrast(1.1);
+            transition: filter 0.5s ease;
+        }
+        
+        .side-banner-img:hover {
+            filter: grayscale(0%) contrast(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="fixed w-full z-50 glass-header border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="text-lg font-bold tracking-tighter">NAI MALDONADO</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-10 text-[11px] font-medium uppercase tracking-[0.2em]">
+                <a href="#filosofia" class="nav-link">Filosofía</a>
+                <a href="#metodo" class="nav-link">Método</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+
+            <a href="https://calendly.com" target="_blank" class="hidden md:block btn-luxury px-6 py-2 text-[10px] uppercase tracking-[0.2em]">
+                Agendar Sesión
+            </a>
+
+            <button class="md:hidden text-2xl">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-24 pb-12 relative overflow-hidden">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal-left z-10 order-2 md:order-1">
+                <div class="mb-6 flex items-center space-x-4">
+                    <span class="h-[1px] w-12 bg-gray-300"></span>
+                    <span class="text-[10px] uppercase tracking-[0.4em] text-gray-500">Estrategia 2026</span>
+                </div>
+                <h1 class="text-6xl md:text-7xl lg:text-8xl mb-8 leading-[1.05]">
+                    El negocio es un <br><span class="serif italic">espejo.</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-10 max-w-lg font-light leading-relaxed">
+                    Diseño contextos donde las decisiones fluyen. Utilizo el <strong>Yoga</strong> como tecnología de presencia y el <strong>Behavioral Design</strong> como arquitectura de resultados.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#metodo" class="btn-luxury px-10 py-5 text-xs uppercase tracking-[0.2em] bg-black text-white text-center">Explorar Método</a>
+                    <a href="#filosofia" class="flex items-center space-x-3 text-xs uppercase tracking-[0.2em] hover:opacity-50 transition justify-center">
+                        <span>Nuestra Narrativa</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative reveal-right order-1 md:order-2 flex justify-center">
+                <div class="relative w-full max-w-[500px] hero-img-mask hero-image-shadow">
+                    <!-- IMAGEN PRINCIPAL (Actualizada a tu ruta local) -->
+                    <img src="images/nai-foto.jpeg" alt="Nai Maldonado" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition duration-1000 rounded-sm">
+                    
+                    <!-- BANNER LATERAL (Actualizada a tu ruta local) -->
+                    <div class="absolute -bottom-10 -left-12 bg-white p-4 shadow-2xl hidden lg:block w-[300px] border-l-4 border-black z-20">
+                        <div class="side-banner-container mb-4">
+                            <img src="images/nai-foto.jpeg" alt="Nai Maldonado - Filosofía" class="side-banner-img">
+                        </div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-gray-400 mb-2">Filosofía Raíz</p>
+                        <p class="serif italic text-base leading-snug">"Como lideras en el tapete, lideras en tu empresa."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Filosofía -->
+    <section id="filosofia" class="section-padding bg-black text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center reveal-up">
+                <h2 class="text-3xl md:text-5xl mb-16 leading-tight serif italic">
+                    "Cuando hay presencia y perspectiva, siempre aparece el camino."
+                </h2>
+                <div class="grid md:grid-cols-2 gap-16 text-left">
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        Tras años atravesando crisis reales en el mundo empresarial, comprendí que el éxito comercial no está peleado con la humanidad. El crecimiento sostenible nace de estrategias que respetan a las personas.
+                    </p>
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        Integramos <strong>Lean Startup</strong> y <strong>Design Thinking</strong> con un rigor consciente. No solo te digo qué hacer, te acompaño a descubrir desde dónde estás decidiendo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares de Trabajo -->
+    <section id="metodo" class="section-padding bg-beige">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-baseline mb-24 reveal-up">
+                <h2 class="text-5xl md:text-7xl mb-6 md:mb-0">Arquitectura <br><span class="serif italic">de Decisión</span></h2>
+                <p class="text-[10px] uppercase tracking-[0.4em] text-gray-500 max-w-xs md:text-right">
+                    Metodologías aplicadas para escalar con estructura y propósito.
+                </p>
+            </div>
+
+            <div class="space-y-0">
+                <div class="service-card py-12 flex flex-col md:flex-row items-center reveal-up">
+                    <span class="text-xs font-mono mb-4 md:mb-0 md:w-24">01</span>
+                    <div class="md:flex-1">
+                        <h3 class="text-3xl mb-2">Behavioral Design</h3>
+                        <p class="text-gray-500 font-light max-w-xl">Diseño de contextos que reducen la fricción cognitiva y facilitan que el cliente elija tu opción de forma natural.</p>
+                    </div>
+                    <div class="mt-6 md:mt-0">
+                        <span class="text-[10px] uppercase tracking-widest border border-gray-300 px-4 py-2 rounded-full">Autoridad Técnica</span>
+                    </div>
+                </div>
+
+                <div class="service-card py-12 flex flex-col md:flex-row items-center reveal-up">
+                    <span class="text-xs font-mono mb-4 md:mb-0 md:w-24">02</span>
+                    <div class="md:flex-1">
+                        <h3 class="text-3xl mb-2">Business Yoga</h3>
+                        <p class="text-gray-500 font-light max-w-xl">Habilidades de propiocepción e interocepción aplicadas a la toma de decisiones compleja y liderazgo de equipos de alto impacto.</p>
+                    </div>
+                    <div class="mt-6 md:mt-0">
+                        <span class="text-[10px] uppercase tracking-widest border border-gray-300 px-4 py-2 rounded-full">Liderazgo Consciente</span>
+                    </div>
+                </div>
+
+                <div class="service-card py-12 flex flex-col md:flex-row items-center reveal-up">
+                    <span class="text-xs font-mono mb-4 md:mb-0 md:w-24">03</span>
+                    <div class="md:flex-1">
+                        <h3 class="text-3xl mb-2">Escalabilidad Lean</h3>
+                        <p class="text-gray-500 font-light max-w-xl">Frameworks de ejecución y validación constante para construir modelos de negocio robustos y replicables.</p>
+                    </div>
+                    <div class="mt-6 md:mt-0">
+                        <span class="text-[10px] uppercase tracking-widest border border-gray-300 px-4 py-2 rounded-full">Growth & Scale</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-black text-white pt-24 pb-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-2">
+                    <p class="text-gray-500 max-w-sm text-sm font-light">
+                        Integrando la tecnología de la presencia con la arquitectura del comportamiento para negocios que trascienden lo convencional.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-[10px] uppercase tracking-[0.3em] text-gray-400 mb-6">Social</h4>
+                    <ul class="space-y-4 text-[11px] tracking-widest uppercase">
+                        <li><a href="#" class="hover:text-gray-400 transition">LinkedIn</a></li>
+                        <li><a href="#" class="hover:text-gray-400 transition">Instagram</a></li>
+                        <li><a href="#" class="hover:text-gray-400 transition">Podcast</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[10px] uppercase tracking-[0.3em] text-gray-400 mb-6">Contacto</h4>
+                    <a href="mailto:hola@naimaldonado.com" class="text-sm hover:text-gray-400 transition font-light">hola@naimaldonado.com</a>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center text-[9px] uppercase tracking-[0.4em] text-gray-600">
+                <p>© 2026 Nai Maldonado. Todos los derechos reservados.</p>
+                <p class="mt-4 md:mt-0">Estrategia con Consciencia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        ScrollReveal().reveal('.reveal-up', {
+            distance: '60px',
+            duration: 1200,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            interval: 150,
+            opacity: 0
+        });
+
+        ScrollReveal().reveal('.reveal-left', {
+            origin: 'left',
+            distance: '80px',
+            duration: 1500,
+            opacity: 0
+        });
+
+        ScrollReveal().reveal('.reveal-right', {
+            origin: 'right',
+            distance: '80px',
+            duration: 1500,
+            opacity: 0
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.paddingTop = '12px';
+                header.style.paddingBottom = '12px';
+                header.style.boxShadow = '0 10px 40px rgba(0,0,0,0.03)';
+            } else {
+                header.style.paddingTop = '20px';
+                header.style.paddingBottom = '20px';
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
